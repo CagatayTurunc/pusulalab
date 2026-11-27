@@ -1,0 +1,20 @@
+{
+  "frames": 300,
+  "active_by_segment": [
+    0,
+    90,
+    0,
+    0,
+    60
+  ],
+  "expected": [
+    0,
+    90,
+    0,
+    0,
+    60
+  ],
+  "camera_test": "not_run",
+  "python": "3.12.14",
+  "opencv": "4.14.0"
+}

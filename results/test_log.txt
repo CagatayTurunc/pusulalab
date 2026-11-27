@@ -1,0 +1,12 @@
+test_center_and_or_condition_and_edges (test_cases.ColorTests.test_center_and_or_condition_and_edges) ... ok
+test_detection_and_exact_red_box (test_cases.ColorTests.test_detection_and_exact_red_box) ... ok
+test_timer_is_continuous_and_resets (test_cases.ColorTests.test_timer_is_continuous_and_resets) ... ok
+test_bad_time_or_too_few_anchors (test_cases.GnssTests.test_bad_time_or_too_few_anchors) ... ok
+test_edges_not_extrapolated (test_cases.GnssTests.test_edges_not_extrapolated) ... ok
+test_gap_uses_elapsed_time (test_cases.GnssTests.test_gap_uses_elapsed_time) ... ok
+test_jump_does_not_poison_next_point (test_cases.GnssTests.test_jump_does_not_poison_next_point) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.026s
+
+OK
