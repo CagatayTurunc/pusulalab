@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Videolar yerelde üretilir; gerçek kayıtlar ayrı bağlantıyla teslim edilir.
+*.avi
+*.mp4

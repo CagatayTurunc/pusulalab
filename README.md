@@ -1,2 +1,38 @@
-# pusulalab
-KTÜ Uzay Kulübü Görev 1 ve 2: GNSS veri temizleme ve HSV renkli nesne deneyi; gereksinimler, mimari ve doğrulama.
+# PusulaLab
+
+KTÜ Uzay Kulübü takım seçimi için **Görev 1: GNSS veri temizleme** ve **Görev 2: HSV ile renkli nesne tespiti** çalışma deposu. Amaç, problemden gereksinime, tasarımdan deney kanıtına izlenebilir bir süreç kurmaktır.
+
+**Durum:** Analiz ve ilk tasarım hazır. Yapay zekâ desteğiyle hazırlanan referans prototip 7 yerel testten geçti; kişisel deney ve anlatım aşaması açık. **Son teslim:** 30 Kasım 2026; saat duyuruda belirtilmedi.
+
+## Başlangıç sırası
+
+1. [Proje kapsamı](docs/01-proje-kapsami.md)
+2. [Gereksinim analizi ve izlenebilirlik](docs/02-gereksinim-analizi.md)
+3. [Sistem tasarımı](docs/03-sistem-tasarimi.md)
+4. [Yazılım mimarisi ve diyagramlar](docs/04-mimari.md)
+5. [Yol haritası ve açık işler](ROADMAP.md)
+6. [Doğrulama planı](docs/05-dogrulama-plani.md) ve [ilk sonuçlar](docs/06-deney-sonuclari.md)
+
+## Çalıştırma
+
+Python 3.10+ önerilir; komutlar repo kökünde çalıştırılır.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python gorev1/clean_gnss.py
+python gorev2/make_demo.py
+python gorev2/color_demo.py --source data/color_demo.avi
+python -m unittest discover -s tests -v
+```
+
+Windows etkinleştirme: `.venv\Scripts\activate`. Kamera için `--source 0`; arayüzde çıkış `q`. [Kurulum ayrıntıları](docs/07-kullanim-ve-teslim.md).
+
+## Kişisel çalışma ve teslim
+
+- Ad soyad / seçilen çalışma alanı: **Doldurulacak**
+- Kendi sesimle 3-5 dakikalık video: **Eklenecek**
+- Zorlandığım adım, denediğim çözüm ve öğrendiklerim: **Gerçek deneyden sonra kendi ifadelerimle yazılacak**
+
+Çalışma kaydı: [deney günlüğü](docs/08-deney-gunlugu.md). Tasarım gerekçeleri: [karar kaydı](docs/09-tasarim-kararlari.md). Sentetik testler gerçek kamera deneyi olarak sunulmaz.
