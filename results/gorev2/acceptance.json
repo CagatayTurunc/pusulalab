@@ -1,0 +1,71 @@
+{
+  "source_kind": "synthetic",
+  "camera_opened": false,
+  "source": "data/color_demo.avi",
+  "frames": 300,
+  "fps": 30.0,
+  "cases": [
+    {
+      "case": "outside",
+      "frames": [
+        0,
+        59
+      ],
+      "expected_detected": 60,
+      "observed_detected": 60,
+      "expected_active": 0,
+      "observed_active": 0,
+      "passed": true
+    },
+    {
+      "case": "inside",
+      "frames": [
+        60,
+        149
+      ],
+      "expected_detected": 90,
+      "observed_detected": 90,
+      "expected_active": 90,
+      "observed_active": 90,
+      "passed": true
+    },
+    {
+      "case": "missing",
+      "frames": [
+        150,
+        179
+      ],
+      "expected_detected": 0,
+      "observed_detected": 0,
+      "expected_active": 0,
+      "observed_active": 0,
+      "passed": true
+    },
+    {
+      "case": "small",
+      "frames": [
+        180,
+        239
+      ],
+      "expected_detected": 60,
+      "observed_detected": 60,
+      "expected_active": 0,
+      "observed_active": 0,
+      "passed": true
+    },
+    {
+      "case": "inside_again",
+      "frames": [
+        240,
+        299
+      ],
+      "expected_detected": 60,
+      "observed_detected": 60,
+      "expected_active": 60,
+      "observed_active": 60,
+      "passed": true
+    }
+  ],
+  "timer_reset_passed": true,
+  "passed": true
+}

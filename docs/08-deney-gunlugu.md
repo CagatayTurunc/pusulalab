@@ -43,6 +43,12 @@ Bu sayfa gerçek çalışma oturumlarını kaydeder. Referans ön koşumu `06-de
 | Kullanıcı doğrulaması | “yaz yaz o da çalışıo” yanıtıyla çalıştığı bildirildi; bu koşuma ait yeni ekran kaydı paylaşılmadı |
 | Sonuç sınırı | Sentetik videoda boyut koşulu kullanıcı tarafından doğrulandı; gerçek kamerada küçük nesne deneyi tamamlandı sayılmadı |
 
+## 28 Kasım 2026 - Alan dışı ve boyut kabul kaydı
+
+Codex, `python -m gorev2.verify_demo` komutunu çalıştırarak beş bölümü yeniden doğruladı. Alan dışı bölümde 60/60 karede tespit ve 0/60 karede uygun durum; küçük nesne bölümünde 60/60 karede tespit ve 0/60 karede uygun durum bulundu. İçeri yeniden girişte sayaç 0’dan başladı. Kaynak sentetik videodur; kamera açılmadı. Ayrıntılar: `results/gorev2/acceptance.json`.
+
+README’nin kişisel deney paragrafı, kullanıcının önceki koşumları, paylaşılan görüntüler ve doğrulamalarından derlendi. Kullanıcı adına yeni bir kamera gözlemi üretilmedi. Video bağlantısı, değerlendirici erişimi ve gönderim henüz tamamlanmadı.
+
 ## Oturum şablonu
 
 | Alan | Kayıt |

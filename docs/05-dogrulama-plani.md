@@ -21,6 +21,7 @@ Komut: `python -m unittest discover -s tests -v`.
 ```sh
 python gorev2/make_demo.py
 python gorev2/color_demo.py --source data/color_demo.avi --headless --output results/gorev2/annotated.avi
+python -m gorev2.verify_demo
 ```
 
 | Aralık | Senaryo | Beklenen uygun kare |
@@ -32,6 +33,8 @@ python gorev2/color_demo.py --source data/color_demo.avi --headless --output res
 | 8-10 s | Tekrar uygun nesne | 60/60 |
 
 300 kare/30 FPS girdide en uzun bölüm 90 karedir. Sayaç ilk karede 0’dan başladığı için gösterilen en yüksek süre 89/30=2,967 s olur.
+
+`verify_demo` yalnız durum sayısını değil, her bölümde nesnenin tespit edilip edilmediğini de doğrular. Alan dışındaki ve küçük nesneli bölümlerde 60/60 tespit olmasına rağmen uygun durum 0/60 olmalıdır. Kabul kaydı: `results/gorev2/acceptance.json`. Bu kanıt sentetik videoya aittir; gerçek kamera test listesi ayrı tutulur.
 
 ## Gerçek deney kabul listesi
 

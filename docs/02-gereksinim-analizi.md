@@ -8,7 +8,7 @@
 |---|---|---|---|
 | G01 | En az iki görev | Görev 1 ve 2 kodları mevcut | Referans prototip var |
 | G02 | Tek düzenli GitHub deposu | İlgili görevler ve kurulum aynı repoda | Bu repo |
-| G03 | Kısa README | Kurulum, video bağlantısı, zorlanılan adım ve çözüm | Kişisel alanlar açık |
+| G03 | Kısa README | Kurulum, video bağlantısı, zorlanılan adım ve çözüm | Kurulum, ad soyad ve yaşanan deneyin özeti hazır; video bağlantısı açık |
 | G04 | Kendi sesinle tek video | 3-5 dakika; demo → mantık → kritik kod | Açık |
 | G05 | Repo/video ve ad soyad paylaşımı | Değerlendiren kişi bağlantıları açabilir | Açık |
 
@@ -34,6 +34,8 @@
 | T206 | Eksenlerden en az birinde ≥%5 | w/W ≥ r VEYA h/H ≥ r; varsayılan r=%6 | `lock_condition`; OR testi |
 | T207 | KİLİT VAR ve sayaç | İki koşul birlikte sağlanınca başlar | `LockTimer`; sıfırlama testi |
 | T208 | Çalışan kod ve demo | Repo kodu + kişinin sesli gösterimi | Kod var; kişisel video açık |
+
+Alan ve boyut koşulları `python -m gorev2.verify_demo` ile sentetik videoda ayrı doğrulandı. [Kabul kaydında](../results/gorev2/acceptance.json) alan dışındaki 60 karede ve küçük nesneli 60 karede tespit var, uygun durum yok. Bu, nesne kaybından ayrı bir kanıttır. Gerçek kamerada alan/boyut deneyi yapılmış olarak kaydedilmedi. Ödevin kamera **veya** video seçeneği, tüm senaryoların ayrıca gerçek kamerada denenmesini zorunlu kılmaz; sesli gösterim teslimi ise açıktır.
 
 ## Ek tasarım gereksinimleri
 

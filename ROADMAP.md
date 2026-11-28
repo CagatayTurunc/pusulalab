@@ -8,12 +8,12 @@ Aşamalar takvimden önce çıkış ölçütlerine göre kapanır. Referans kodu
 | M1 Tasarım ve mimari | 27-28 Kasım | Akışlar, modüller, parametreler ve karar gerekçeleri anlaşılır | İlk sürüm hazır; kişisel inceleme açık |
 | M2 Görev 1 deneyi | 28 Kasım | Kod yeniden çalıştırılmış; eşik etkisi kendi ifadelerinle açıklanmış | Kullanıcı üç eşiği çalıştırdı; görsel gözlem günlüğe kaydedildi; kişisel açıklama geliştiriliyor |
 | M3 Görev 2 deneyi | 28-29 Kasım | Kendi nesnen/kendi videonla alan, boyut, kayıp ve ışık testleri | Kamerada yeşil tespit ve uygun durum görüldü; kullanıcı sayaç sıfırlamayı doğruladı. Küçük nesne sentetik videoda doğrulandı; gerçek kamera alan/boyut ve ek ışık kontrolleri açık |
-| M4 Doğrulama | 29 Kasım | Otomatik testler ve gerçek deney kanıtları ilişkilendirilmiş | Yerel testler geçti; gerçek deney açık |
+| M4 Doğrulama | 29 Kasım | Otomatik testler ve gerçek deney kanıtları ilişkilendirilmiş | 7 birim testi ve 5 sentetik video bölümü geçti; kamera tespiti/sayaç kullanıcıca doğrulandı; ek kamera alan/boyut/ışık kontrolleri açık |
 | M5 Anlatım ve teslim | 29-30 Kasım | Kişisel README, 3-5 dk sesli demo ve erişilebilir bağlantılar | Açık |
 
 ## Sıradaki çalışma
 
-Görev 1 ve kamera deneyindeki doğrulanan adımlar [deney günlüğüne](docs/08-deney-gunlugu.md) işlendi. Küçük nesne davranışı sentetik videoda kullanıcı tarafından doğrulandı. Gerçek kameradaki alan/boyut gözlemleri açık; ikinci ışık koşulu ek doğrulamadır. Sonrasında kişisel README ve sesli video tamamlanacak.
+Görev 1, kamera tespiti/sayaç ve sentetik videonun alan/boyut koşulları [deney günlüğüne](docs/08-deney-gunlugu.md) işlendi. Kişisel README özeti tamamlandı. Ödev kamera veya video kabul eder; her senaryoyu iki kaynakta da tekrarlamak ek doğrulamadır. Sıradaki zorunlu teslim işleri sesli video, README’ye video bağlantısı ve değerlendirici erişimidir.
 
 - [ ] `docs/01` ve `docs/02` dosyalarını oku; her isterin neyi ölçtüğünü kendi cümlelerinle anlat.
 - [x] Kullanıcı kendi terminalinde sanal ortamı kurup Görev 1 eşik deneyini çalıştırdı; çıktılar kontrol edildi.
@@ -23,8 +23,12 @@ Görev 1 ve kamera deneyindeki doğrulanan adımlar [deney günlüğüne](docs/0
 - [x] Gerçek kamera kaynağında telefondaki yeşil örnek tespit edildi; uygun durumda sayaç görüldü.
 - [x] Nesneyi kaldırınca ve yeniden gösterince sayaç sıfırlaması kullanıcı tarafından doğrulandı.
 - [x] Küçük nesne koşulu sentetik videoda kullanıcı tarafından doğrulandı.
-- [ ] Gerçek kamerada tespit sürerken alan dışına taşı; küçük nesne davranışını ayrıca gözle.
+- [x] Sentetik videoda alan dışı ve küçük nesne bölümlerinde tespit devam ederken uygun durumun oluşmadığı kaydedildi.
+- [x] README’ye ad soyad, kurulum ve kişisel deney özeti eklendi.
+- [ ] İsteğe bağlı ek kontrol: gerçek kamerada tespit sürerken alan dışına taşı; küçük nesne davranışını ayrıca gözle.
 - [ ] İsteğe bağlı ek kontrol: ikinci ışık koşulundaki davranışı kaydet.
+- [ ] Kendi sesinle 3-5 dakikalık demo videosunu çek; bağlantıyı README’ye ekle.
+- [ ] Repo/video için değerlendirici erişimini tamamla ve bağlantıları gönder.
 
 ## Görev listesi ve bağımlılıklar
 

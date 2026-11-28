@@ -1,27 +1,12 @@
 # PusulaLab
 
-KTÜ Uzay Kulübü takım seçimi için **Görev 1: GNSS veri temizleme** ve **Görev 2: HSV ile renkli nesne tespiti** çalışma deposu. Amaç, problemden gereksinime, tasarımdan deney kanıtına izlenebilir bir süreç kurmaktır.
+**Çağatay Turunç** · KTÜ Uzay Kulübü · Savaşan İHA Avcı Drone takım seçimi · Yazılım
 
-**Durum:** Analiz ve ilk tasarım hazır; referans prototip 7 yerel testten geçti. Kullanıcı GNSS eşiklerini çalıştırdı; gerçek kamerada yeşil tespiti ve sayaç sıfırlamayı doğruladı. Küçük nesne koşulu sentetik videoda da doğrulandı; gerçek kamerada alan/boyut kontrolleri ve kişisel anlatım açık. **Son teslim:** 30 Kasım 2026; saat duyuruda belirtilmedi.
-
-## Başlangıç sırası
-
-1. [Proje kapsamı](docs/01-proje-kapsami.md)
-2. [Gereksinim analizi ve izlenebilirlik](docs/02-gereksinim-analizi.md)
-3. [Sistem tasarımı](docs/03-sistem-tasarimi.md)
-4. [Yazılım mimarisi ve diyagramlar](docs/04-mimari.md)
-5. [Yol haritası ve açık işler](ROADMAP.md)
-6. [Doğrulama planı](docs/05-dogrulama-plani.md) ve [ilk sonuçlar](docs/06-deney-sonuclari.md)
-
-**İlk çalışma:** [Görev 1’i adım adım incele ve eşik deneyini yeniden üret](docs/10-gorev1-baslangic.md).
-
-**Sıradaki deney:** [Görev 2 kamera/nesne çalışması](docs/11-gorev2-baslangic.md): arayüzü tanıma, alan ve boyut deneyi, sayaç sıfırlama, HSV ve ışık gözlemi.
-
-**Anlatım provası:** [Sunum çalışma rehberi](docs/Sunum.md) · [PDF sürümü](docs/Sunum.pdf). Ekranda gösterilecek adımlar, örnek cümleler ve olası sorular; Görev 2 bölümü gerçek deneyle tamamlanacak.
+Seçilen çalışmalar: **Görev 1: GNSS veri temizleme** ve **Görev 2: HSV ile renkli nesne tespiti**. Görev 1’de hız eşiği ve doğrusal interpolasyon kullanılır; gerçek konum yalnız değerlendirmeye girer. Görev 2’de tek renkli nesne konturla bulunur; merkez alanı ve boyut koşuluna göre durum ve kesintisiz süre gösterilir.
 
 ## Çalıştırma
 
-Python 3.10+ önerilir; komutlar repo kökünde çalıştırılır.
+Komutlar repo kökünde çalıştırılır. Python 3.10+ önerilir; kullanıcı koşumu Python 3.9.6 ile de doğrulandı.
 
 ```sh
 python3 -m venv .venv
@@ -30,15 +15,23 @@ python -m pip install -r requirements.txt
 python gorev1/clean_gnss.py
 python gorev2/make_demo.py
 python gorev2/color_demo.py --source data/color_demo.avi
+python -m gorev2.verify_demo
 python -m unittest discover -s tests -v
 ```
 
-Windows etkinleştirme: `.venv\Scripts\activate`. Kamera için `--source 0`; arayüzde çıkış `q`. [Kurulum ayrıntıları](docs/07-kullanim-ve-teslim.md).
+Kamera için `python gorev2/color_demo.py --source 0`; çıkış `q`. Windows etkinleştirme: `.venv\Scripts\activate`. Bağımlılıklar: NumPy, matplotlib, OpenCV ve Pillow. [Kullanım ayrıntıları](docs/07-kullanim-ve-teslim.md).
 
-## Kişisel çalışma ve teslim
+## Deney sırasında öğrendiklerim
 
-- Ad soyad / seçilen çalışma alanı: **Doldurulacak**
-- Kendi sesimle 3-5 dakikalık video: **Eklenecek**
-- Zorlandığım adım, denediğim çözüm ve öğrendiklerim: **Gerçek deneyden sonra kendi ifadelerimle yazılacak**
+15, 20 ve 30 m/s eşiklerini kendi bilgisayarımda çalıştırdım. 15 m/s’de çok sayıda geçerli ölçüm de elendi ve rota belirgin biçimde bozuldu; 30 m/s bu veri setinde gerçek rotaya daha yakın sonuç verdi. Kamera denemesinde ilk olarak yüzümü ve koyu telefonu gösterdiğimde kırmızı kutu oluşmadı. Telefonda yeşil bir örnek gösterince tespit ve sayaç çalıştı; nesneyi kaldırıp yeniden gösterince sayaç sıfırdan başladı. Böylece uygulamanın herhangi bir nesneyi değil, seçilen renk aralığını aradığını gördüm. Küçük nesne davranışını kontrollü sentetik videoda gözlemledim.
 
-Çalışma kaydı: [deney günlüğü](docs/08-deney-gunlugu.md). Tasarım gerekçeleri: [karar kaydı](docs/09-tasarim-kararlari.md). Sentetik testler gerçek kamera deneyi olarak sunulmaz.
+## Kanıt ve teslim
+
+- Görev 1: varsayılan ayarda 8 eksik satır ve 5 sıçrama işlendi; aynı 73 satırda hata **6,5455 m → 1,1653 m**. [İlk sonuçlar](docs/06-deney-sonuclari.md).
+- Görev 2: alan dışı, alan içi, kayıp ve küçük nesne için [sentetik video kabul kaydı](results/gorev2/acceptance.json). Gerçek kamerada yeşil tespit ve sayaç sıfırlama ayrıca doğrulandı; alan/boyut kamera kontrolleri henüz kaydedilmedi.
+- **Kendi sesimle 3-5 dakikalık video:** çekimden sonra bağlantı eklenecek.
+- Repo şu anda özel; teslimde değerlendirici erişimi ve bağlantı paylaşımı tamamlanacak.
+
+[Yol haritası](ROADMAP.md) · [Gereksinimler](docs/02-gereksinim-analizi.md) · [Sistem tasarımı](docs/03-sistem-tasarimi.md) · [Mimari](docs/04-mimari.md) · [Deney günlüğü](docs/08-deney-gunlugu.md) · [Sunum rehberi](docs/Sunum.md)
+
+Kod ve belgeler yapay zekâ desteğiyle hazırlandı. Kişisel koşumlar, paylaşılan kamera gözlemleri ve sentetik kanıtlar deney günlüğünde ayrı kaydedildi.
