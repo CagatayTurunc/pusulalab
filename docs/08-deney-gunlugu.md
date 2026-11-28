@@ -29,8 +29,19 @@ Bu sayfa gerçek çalışma oturumlarını kaydeder. Referans ön koşumu `06-de
 | Sayaç kaybı ve yeniden başlama | Nesneyi kaldırınca 0’a düşmesi, yeniden gösterince 0’dan başlaması kullanıcı tarafından “evet oldu” yanıtıyla doğrulandı; ayrı kare kaydı yok |
 | Parametre durumu | Varsayılan yeşil aralığıyla çalıştırma yönlendirmesi verildi; kullanıcı ayrıca parametre değişikliği bildirmedi |
 | Doğrulanan kapsam | Bu ortamda renkli bölge tespiti ve uygun durum; kullanıcı beyanıyla kayıp/yeniden başlama |
-| Açık kontroller | Tespit sürerken alan dışına çıkma; küçük nesne koşulu; ikinci ışık koşulu |
+| Açık kontroller | Gerçek kamerada tespit sürerken alan dışına çıkma; küçük nesne koşulu. İkinci ışık ek deney olarak açık |
 | Kanıtın saklanması | Kişisel kamera görüntüsü repoya yüklenmedi; bu kayıt paylaşılan görüntü ve kullanıcı beyanını özetler |
+
+## 28 Kasım 2026 - Küçük nesne koşulu, sentetik video
+
+| Alan | Kayıt |
+|---|---|
+| Kaynak | `data/color_demo.avi`; kodla üretilmiş sentetik video |
+| Yönlendirilen komut | `python gorev2/color_demo.py --source data/color_demo.avi` |
+| İncelenen bölüm | 6-8 saniye: merkezde küçük yeşil daire |
+| Beklenen davranış | Nesne tespit edilip kırmızı kutu çizilirken boyut yetersiz olduğu için KİLİT YOK ve süre 0 |
+| Kullanıcı doğrulaması | “yaz yaz o da çalışıo” yanıtıyla çalıştığı bildirildi; bu koşuma ait yeni ekran kaydı paylaşılmadı |
+| Sonuç sınırı | Sentetik videoda boyut koşulu kullanıcı tarafından doğrulandı; gerçek kamerada küçük nesne deneyi tamamlandı sayılmadı |
 
 ## Oturum şablonu
 

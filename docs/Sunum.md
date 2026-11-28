@@ -6,7 +6,7 @@ Bu rehber, ekranda gösterdiğin şey ile söylediğin cümlenin birbiriyle tuta
 
 ### Şu an neyi gerçekten söyleyebilirsin?
 
-Görev 1’i Mac’inde üç eşikle çalıştırdın. Görev 2’de telefondaki yeşil bölge kırmızı kutuyla bulundu; KİLİT VAR ve 8,188 s görüldü. Kaldırıp yeniden gösterdiğinde sayacın sıfırlandığını doğruladın. Alan dışı, küçük nesne ve ikinci ışık deneyi ile sesli video açık.
+Görev 1’i Mac’inde üç eşikle çalıştırdın. Görev 2’de telefondaki yeşil bölge kırmızı kutuyla bulundu; KİLİT VAR ve 8,188 s görüldü. Kaldırıp yeniden gösterdiğinde sayacın sıfırlandığını doğruladın. Küçük nesne koşulunu sentetik videoda da doğruladın. Gerçek kamera alan/boyut kontrolleri ve sesli video açık; ikinci ışık ek deney.
 
 ### Önerilen video sırası - toplam yaklaşık 4 dakika 30 saniye
 
@@ -98,7 +98,7 @@ last: son kabul edilen ölçümün indeksi. continue: sıçrama kararından sonr
 
 ## Görev 2 demo ve anlatım
 
-Kamerada yeşil tespit ve uygun durum görüldü; kayıp/yeniden başlama kullanıcı tarafından doğrulandı. Alan dışı, küçük nesne ve ikinci ışık kontrolleri açık. Demo cümlelerini ekranda gösterdiğin durumla eşleştir.
+Kamerada yeşil tespit ve uygun durum görüldü; kayıp/yeniden başlama kullanıcı tarafından doğrulandı. Küçük nesne koşulu sentetik videoda doğrulandı. Gerçek kamera alan/boyut ve ek ışık kontrolleri açık. Demo cümlelerini gösterdiğin durumla eşleştir.
 
 ### Ekranda göster
 
@@ -130,7 +130,7 @@ Kendi tek renkli nesneni kullan. Önce alan dışında tut; sonra merkeze getir;
 
 detect: HSV, maske ve kontur. lock_condition: merkez ve “veya” koşulu. LockTimer.update: kesintisiz süre ve sıfırlama. annotate: alan, kırmızı kutu, saat ve Türkçe yazı.
 
-Sentetik video gösterirsen “Bu, kontrol amaçlı üretilmiş sentetik video” diye belirt. Kendi nesne deneyinde kullandığın renk, HSV aralığı ve ışık gözlemini ayrıca kaydet.
+Küçük nesne için söyleyebileceğin cümle: “Boyut koşulunu kontrollü sentetik videoda denedim. Nesne merkezde tespit edilse de yeterince büyük olmadığında KİLİT YOK kaldı.” Kendi kamera ve ışık deneyini bundan ayrı anlat.
 
 ---
 

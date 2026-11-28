@@ -7,13 +7,13 @@ Aşamalar takvimden önce çıkış ölçütlerine göre kapanır. Referans kodu
 | M0 Kapsam ve analiz | 27 Kasım | İsterler kimlikli, belirsizlikler yazılı | İlk sürüm hazır |
 | M1 Tasarım ve mimari | 27-28 Kasım | Akışlar, modüller, parametreler ve karar gerekçeleri anlaşılır | İlk sürüm hazır; kişisel inceleme açık |
 | M2 Görev 1 deneyi | 28 Kasım | Kod yeniden çalıştırılmış; eşik etkisi kendi ifadelerinle açıklanmış | Kullanıcı üç eşiği çalıştırdı; görsel gözlem günlüğe kaydedildi; kişisel açıklama geliştiriliyor |
-| M3 Görev 2 deneyi | 28-29 Kasım | Kendi nesnen/kendi videonla alan, boyut, kayıp ve ışık testleri | Kamerada yeşil tespit ve uygun durum görüldü; kullanıcı sayaç sıfırlamayı doğruladı. Alan dışı, küçük nesne ve ikinci ışık açık |
+| M3 Görev 2 deneyi | 28-29 Kasım | Kendi nesnen/kendi videonla alan, boyut, kayıp ve ışık testleri | Kamerada yeşil tespit ve uygun durum görüldü; kullanıcı sayaç sıfırlamayı doğruladı. Küçük nesne sentetik videoda doğrulandı; gerçek kamera alan/boyut ve ek ışık kontrolleri açık |
 | M4 Doğrulama | 29 Kasım | Otomatik testler ve gerçek deney kanıtları ilişkilendirilmiş | Yerel testler geçti; gerçek deney açık |
 | M5 Anlatım ve teslim | 29-30 Kasım | Kişisel README, 3-5 dk sesli demo ve erişilebilir bağlantılar | Açık |
 
 ## Sıradaki çalışma
 
-Görev 1 ve kamera deneyindeki doğrulanan adımlar [deney günlüğüne](docs/08-deney-gunlugu.md) işlendi. Sıradaki çalışma yeşil bölge tespit edilmeye devam ederken merkezini alan dışına taşımak, ardından boyut ve ikinci ışık koşulunu denemek.
+Görev 1 ve kamera deneyindeki doğrulanan adımlar [deney günlüğüne](docs/08-deney-gunlugu.md) işlendi. Küçük nesne davranışı sentetik videoda kullanıcı tarafından doğrulandı. Gerçek kameradaki alan/boyut gözlemleri açık; ikinci ışık koşulu ek doğrulamadır. Sonrasında kişisel README ve sesli video tamamlanacak.
 
 - [ ] `docs/01` ve `docs/02` dosyalarını oku; her isterin neyi ölçtüğünü kendi cümlelerinle anlat.
 - [x] Kullanıcı kendi terminalinde sanal ortamı kurup Görev 1 eşik deneyini çalıştırdı; çıktılar kontrol edildi.
@@ -22,7 +22,9 @@ Görev 1 ve kamera deneyindeki doğrulanan adımlar [deney günlüğüne](docs/0
 - [x] 15, 20 ve 30 m/s ayarları farklı çıktı klasörlerinde çalıştırıldı; ilk gözlem günlüğe kaydedildi.
 - [x] Gerçek kamera kaynağında telefondaki yeşil örnek tespit edildi; uygun durumda sayaç görüldü.
 - [x] Nesneyi kaldırınca ve yeniden gösterince sayaç sıfırlaması kullanıcı tarafından doğrulandı.
-- [ ] Tespit sürerken alan dışına taşı; küçük nesne ve ikinci ışık deneyini tamamla.
+- [x] Küçük nesne koşulu sentetik videoda kullanıcı tarafından doğrulandı.
+- [ ] Gerçek kamerada tespit sürerken alan dışına taşı; küçük nesne davranışını ayrıca gözle.
+- [ ] İsteğe bağlı ek kontrol: ikinci ışık koşulundaki davranışı kaydet.
 
 ## Görev listesi ve bağımlılıklar
 

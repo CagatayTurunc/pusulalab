@@ -2,7 +2,7 @@
 
 Bu aşamada amaç tek renkli bir nesneyi bulmak ve konum/boyut koşuluna göre arayüz durumunu gözlemlemek. Hazır prototipi çalıştırmak ile gerçek nesneyle kalibrasyon yapmak ayrı adımlardır.
 
-**Son durum:** Kullanıcı kamerada telefondaki yeşil bölgeyi tespit ettirdi; ekran görüntüsünde KİLİT VAR ve 8,188 s görüldü. Nesne kaldırıldığında ve yeniden gösterildiğinde sayacın sıfırlandığı kullanıcı tarafından doğrulandı. Alan dışı, küçük nesne ve ikinci ışık deneyi henüz doğrulanmadı.
+**Son durum:** Kullanıcı kamerada telefondaki yeşil bölgeyi tespit ettirdi; ekran görüntüsünde KİLİT VAR ve 8,188 s görüldü. Nesne kaldırıldığında ve yeniden gösterildiğinde sayacın sıfırlandığı kullanıcı tarafından doğrulandı. Küçük nesne koşulu ayrıca sentetik videoda kullanıcı tarafından doğrulandı. Gerçek kamerada alan dışı/küçük nesne ve ek ikinci ışık deneyi henüz doğrulanmadı.
 
 ## 1. Ön kontrol
 
