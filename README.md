@@ -15,6 +15,8 @@ KTÜ Uzay Kulübü takım seçimi için **Görev 1: GNSS veri temizleme** ve **G
 
 **İlk çalışma:** [Görev 1’i adım adım incele ve eşik deneyini yeniden üret](docs/10-gorev1-baslangic.md).
 
+**Anlatım provası:** [Sunum çalışma rehberi](docs/Sunum.md) · [PDF sürümü](docs/Sunum.pdf). Ekranda gösterilecek adımlar, örnek cümleler ve olası sorular; Görev 2 bölümü gerçek deneyle tamamlanacak.
+
 ## Çalıştırma
 
 Python 3.10+ önerilir; komutlar repo kökünde çalıştırılır.
