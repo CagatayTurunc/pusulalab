@@ -1,0 +1,22 @@
+{
+  "rows": 81,
+  "missing": 8,
+  "jumps": 5,
+  "accepted": 68,
+  "max_speed_m_s": 30.0,
+  "jump_times_s": [
+    4.0,
+    11.5,
+    18.5,
+    25.0,
+    34.5
+  ],
+  "raw_mean_error_m": 6.545519944114916,
+  "raw_evaluated_rows": 73,
+  "clean_mean_error_m": 1.1470178017920682,
+  "clean_evaluated_rows": 81,
+  "common_raw_mean_error_m": 6.545519944114916,
+  "common_clean_mean_error_m": 1.1653023091655708,
+  "common_evaluated_rows": 73,
+  "unfilled_rows": 0
+}

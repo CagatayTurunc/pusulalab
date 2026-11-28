@@ -13,6 +13,8 @@ KTÜ Uzay Kulübü takım seçimi için **Görev 1: GNSS veri temizleme** ve **G
 5. [Yol haritası ve açık işler](ROADMAP.md)
 6. [Doğrulama planı](docs/05-dogrulama-plani.md) ve [ilk sonuçlar](docs/06-deney-sonuclari.md)
 
+**İlk çalışma:** [Görev 1’i adım adım incele ve eşik deneyini yeniden üret](docs/10-gorev1-baslangic.md).
+
 ## Çalıştırma
 
 Python 3.10+ önerilir; komutlar repo kökünde çalıştırılır.
