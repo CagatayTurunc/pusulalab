@@ -1,0 +1,56 @@
+{
+  "date_label": "2026-11-28",
+  "actor": "Codex",
+  "source_kind": "synthetic",
+  "camera_opened": false,
+  "python": "3.9.6",
+  "opencv": "4.14.0",
+  "pillow": "11.3.0",
+  "fps": 30.0,
+  "frames": 300,
+  "active_frames": 150,
+  "max_continuous_s": 2.966666666666667,
+  "segments": [
+    {
+      "frames": [
+        0,
+        59
+      ],
+      "expected_active": 0,
+      "observed_active": 0
+    },
+    {
+      "frames": [
+        60,
+        149
+      ],
+      "expected_active": 90,
+      "observed_active": 90
+    },
+    {
+      "frames": [
+        150,
+        179
+      ],
+      "expected_active": 0,
+      "observed_active": 0
+    },
+    {
+      "frames": [
+        180,
+        239
+      ],
+      "expected_active": 0,
+      "observed_active": 0
+    },
+    {
+      "frames": [
+        240,
+        299
+      ],
+      "expected_active": 60,
+      "observed_active": 60
+    }
+  ],
+  "timer_reset_verified": true
+}

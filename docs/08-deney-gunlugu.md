@@ -1,6 +1,21 @@
 # Kişisel deney günlüğü
 
-Bu sayfa gerçek çalışma oturumlarında doldurulacak. Önceki referans ön koşumunun sonuçları `06-deney-sonuclari.md` dosyasında; henüz kişisel deney kaydı eklenmedi.
+Bu sayfa gerçek çalışma oturumlarını kaydeder. Referans ön koşumu `06-deney-sonuclari.md` dosyasındadır. Aşağıdaki ilk kayıt, kullanıcının çalıştırdığı çıktılar ve konuşmada paylaştığı gözlemden oluşturuldu; kullanıcı tarafından onaylanmamış bir zorlanma öyküsü eklenmedi.
+
+## 28 Kasım 2026 - Görev 1 yeniden üretim
+
+| Alan | Kayıt |
+|---|---|
+| Amaç | 15, 20 ve 30 m/s hız eşiklerinin etkisini karşılaştırmak |
+| Girdi | Verilen GNSS CSV’si; kaynak SHA-256: c504be96fc4f92975ce82977dd93ee7f76af50d57a6bbfb85c1b46a9b9350bae |
+| Ortam | Kullanıcının Mac’i; Python 3.9.6, NumPy 2.0.2, matplotlib 3.9.4 |
+| Komut | `python -m gorev1.compare_thresholds --output results/benim-esik-deneyim --actor kullanici` |
+| Ölçülen sonuç | 15/20/30 m/s’de sırasıyla 62/7/5 ölçüm elendi; 70/81/81 sonlu çıktı üretildi |
+| Kullanıcının ilk görsel yorumu | “15 ms de ufak tefek şaşmalar olurken 30 ms de gayet temiz ilerliyor” ifadesinin uygunluğu soruldu |
+| Birlikte netleştirilen yorum | Birim m/s olmalı; 15 m/s’deki sapma belirgin, 30 m/s bu veri setinde gerçek rotaya daha yakın. Evrensel başarı iddiası yok |
+| Kanıt | Yerel `results/benim-esik-deneyim/` çıktıları kontrol edildi; bu klasör henüz Git’e eklenmedi |
+| Zorlanılan adım | Kullanıcıdan kişisel açıklama henüz alınmadı |
+| Sonraki adım | Görev 2’de gerçek nesne ve koşul geçişleri deneyi |
 
 ## Oturum şablonu
 

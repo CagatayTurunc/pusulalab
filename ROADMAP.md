@@ -6,19 +6,20 @@ Aşamalar takvimden önce çıkış ölçütlerine göre kapanır. Referans kodu
 |---|---|---|---|
 | M0 Kapsam ve analiz | 27 Kasım | İsterler kimlikli, belirsizlikler yazılı | İlk sürüm hazır |
 | M1 Tasarım ve mimari | 27-28 Kasım | Akışlar, modüller, parametreler ve karar gerekçeleri anlaşılır | İlk sürüm hazır; kişisel inceleme açık |
-| M2 Görev 1 deneyi | 28 Kasım | Kod yeniden çalıştırılmış; eşik etkisi kendi ifadelerinle açıklanmış | Üç eşik Codex ile yeniden üretildi; kişisel inceleme açık |
-| M3 Görev 2 deneyi | 28-29 Kasım | Kendi nesnen/kendi videonla alan, boyut, kayıp ve ışık testleri | Sentetik ön kontrol var; gerçek deney açık |
+| M2 Görev 1 deneyi | 28 Kasım | Kod yeniden çalıştırılmış; eşik etkisi kendi ifadelerinle açıklanmış | Kullanıcı üç eşiği çalıştırdı; görsel gözlem günlüğe kaydedildi; kişisel açıklama geliştiriliyor |
+| M3 Görev 2 deneyi | 28-29 Kasım | Kendi nesnen/kendi videonla alan, boyut, kayıp ve ışık testleri | Kullanıcının sanal ortamında sentetik ön kontrol yeniden yapıldı; gerçek deney açık |
 | M4 Doğrulama | 29 Kasım | Otomatik testler ve gerçek deney kanıtları ilişkilendirilmiş | Yerel testler geçti; gerçek deney açık |
 | M5 Anlatım ve teslim | 29-30 Kasım | Kişisel README, 3-5 dk sesli demo ve erişilebilir bağlantılar | Açık |
 
 ## Sıradaki çalışma
 
-28 Kasım koşumu: [Görev 1 başlangıç notu](docs/10-gorev1-baslangic.md). Üç ayar ayrı klasörlerde yeniden üretildi; ortak örnek kümesi karşılaştırıldı ve hata ortalamaları bağımsız doğrulandı. Aşağıdaki kutular kullanıcının kişisel çalışmasına ait olduğundan açık kalır.
+Görev 1’in kullanıcı koşumu ve ilk gözlemi [deney günlüğüne](docs/08-deney-gunlugu.md) işlendi. Sıradaki çalışma [Görev 2 başlangıç rehberindeki](docs/11-gorev2-baslangic.md) A-F adımlarını gerçek nesneyle denemek.
 
 - [ ] `docs/01` ve `docs/02` dosyalarını oku; her isterin neyi ölçtüğünü kendi cümlelerinle anlat.
-- [ ] Sanal ortamı kendi terminalinde kur; testi ve Görev 1 komutunu çalıştır.
+- [x] Kullanıcı kendi terminalinde sanal ortamı kurup Görev 1 eşik deneyini çalıştırdı; çıktılar kontrol edildi.
+- [ ] Otomatik test komutunu kullanıcı olarak çalıştır ve sonuçlarını incele.
 - [ ] `results/gorev1/metrics.json` değerlerini kontrol et; 73 ve 81 satırlık karşılaştırmanın farkını açıkla.
-- [ ] 15, 20 ve 30 m/s ayarlarını farklı çıktı klasörlerinde dene; günlükte beklenen/gözlenen sonucu yaz.
+- [x] 15, 20 ve 30 m/s ayarları farklı çıktı klasörlerinde çalıştırıldı; ilk gözlem günlüğe kaydedildi.
 - [ ] Görev 2’de kendi nesnenle deneye geç; HSV aralığını ve ışık koşulunu kaydet.
 
 ## Görev listesi ve bağımlılıklar

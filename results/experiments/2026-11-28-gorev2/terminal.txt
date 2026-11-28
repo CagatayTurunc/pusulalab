@@ -1,0 +1,1 @@
+Kare: 300; koşulu sağlayan: 150; en uzun süre: 2.967 s
