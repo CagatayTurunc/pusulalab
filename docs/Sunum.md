@@ -6,7 +6,7 @@ Bu rehber, ekranda gösterdiğin şey ile söylediğin cümlenin birbiriyle tuta
 
 ### Şu an neyi gerçekten söyleyebilirsin?
 
-Görev 1’i kendi Mac’inde çalıştırdın; 15, 20 ve 30 m/s ayarlarının çıktıları oluştu. Grafiklerde 30 m/s’nin bu veri setinde daha uygun rota verdiğini gözlemledin. Görev 2’nin kendi nesnenle deneyi ve son sesli video henüz tamamlanmadı.
+Görev 1’i Mac’inde üç eşikle çalıştırdın. Görev 2’de telefondaki yeşil bölge kırmızı kutuyla bulundu; KİLİT VAR ve 8,188 s görüldü. Kaldırıp yeniden gösterdiğinde sayacın sıfırlandığını doğruladın. Alan dışı, küçük nesne ve ikinci ışık deneyi ile sesli video açık.
 
 ### Önerilen video sırası - toplam yaklaşık 4 dakika 30 saniye
 
@@ -98,7 +98,7 @@ last: son kabul edilen ölçümün indeksi. continue: sıçrama kararından sonr
 
 ## Görev 2 demo ve anlatım
 
-Bu sayfa hazırlık taslağıdır. Demo cümlelerini kendi kamera veya video deneyinle doğruladıktan sonra kullan. Henüz yapmadığın ışık/HSV deneyi için sonuç iddiası ekleme.
+Kamerada yeşil tespit ve uygun durum görüldü; kayıp/yeniden başlama kullanıcı tarafından doğrulandı. Alan dışı, küçük nesne ve ikinci ışık kontrolleri açık. Demo cümlelerini ekranda gösterdiğin durumla eşleştir.
 
 ### Ekranda göster
 
@@ -187,7 +187,7 @@ Sentetik video gösterirsen “Bu, kontrol amaçlı üretilmiş sentetik video�
 
 > “Bu çalışmada en çok [gerçekten zorlandığın konu] üzerinde durdum. Önce [gerçekten denediğin yaklaşım] denedim; [gözlediğin sonuç] gördüm. Sonra [yaptığın değişiklik] uyguladım. Bu deneyden [kendi öğrendiğin nokta] sonucunu çıkardım. Sonraki adımım [somut iyileştirme] olacak.”
 
-Mevcut gözleminden yararlanabilirsin: “Eşiği küçültmenin her zaman daha temiz sonuç vermediğini gördüm.” Bu, yaptığın 15/20/30 m/s deneyiyle desteklenir. Yaşamadığın bir hata veya zorlanma öyküsü ekleme.
+Gerçek gözlem örneğin: “İlk denemede yüzümü ve koyu telefonu gösterdiğimde kutu oluşmadı. Telefonda yeşil bir örnek gösterince tespit oluştu. Böylece uygulamanın seçilen rengi aradığını gördüm.” GNSS için: “Eşiği küçültmek her zaman daha temiz sonuç vermedi.” Bunları kendi konuşma biçimine uyarla.
 
 ### Kayıt öncesi kontrol
 
@@ -195,4 +195,4 @@ Mevcut gözleminden yararlanabilirsin: “Eşiği küçültmenin her zaman daha 
 
 ### Bu rehberin dayandığı kayıtlar
 
-Kullanıcının 28 Kasım koşumu: results/benim-esik-deneyim/comparison.json; Python 3.9.6, NumPy 2.0.2, matplotlib 3.9.4. Kullanıcı gözlemi: 15 m/s ve 30 m/s grafik karşılaştırması. Kod: gorev1/clean_gnss.py ve gorev2/color_demo.py. Teslim sırası: sağlanan ödev PDF’si ve docs/07-kullanim-ve-teslim.md. Rehber yapay zekâ desteğiyle hazırlanmıştır; kişisel anlatımın ve tamamlanmamış deneylerin yerine geçmez.
+Kaynaklar: kullanıcının 28 Kasım GNSS çıktıları (results/benim-esik-deneyim/comparison.json), kamera ekran görüntüsü ve sayaç sıfırlama beyanı; gorev1/clean_gnss.py, gorev2/color_demo.py; sağlanan ödev PDF’si ve docs/07-kullanim-ve-teslim.md. Kişisel kamera görüntüleri repoya eklenmedi. Rehber yapay zekâ desteğiyle hazırlanmıştır; kendi anlatımın ve açık deneylerin yerine geçmez.

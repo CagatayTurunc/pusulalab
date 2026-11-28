@@ -17,6 +17,21 @@ Bu sayfa gerçek çalışma oturumlarını kaydeder. Referans ön koşumu `06-de
 | Zorlanılan adım | Kullanıcıdan kişisel açıklama henüz alınmadı |
 | Sonraki adım | Görev 2’de gerçek nesne ve koşul geçişleri deneyi |
 
+## 28 Kasım 2026 - Gerçek kamera ile renkli nesne deneyi
+
+| Alan | Kayıt |
+|---|---|
+| Amaç | Yeşil renk tespiti, uygun durum ve sayaç sıfırlama davranışını görmek |
+| Kaynak | Mac kamerası; telefonda gösterilen yeşil renk örneği |
+| İlk gözlem | Yüz ve koyu renkli telefon gösterildiğinde kırmızı kutu oluşmadı; KİLİT YOK yazdı |
+| Açıklama | Uygulama genel nesne tanıma yapmıyor; yapılandırılan yeşil HSV aralığını arıyor |
+| Tespit kanıtı | Paylaşılan 11:59:41 ekran görüntüsünde yeşil bölge kırmızı kutu içinde; KİLİT VAR ve 8,188 s görünüyor |
+| Sayaç kaybı ve yeniden başlama | Nesneyi kaldırınca 0’a düşmesi, yeniden gösterince 0’dan başlaması kullanıcı tarafından “evet oldu” yanıtıyla doğrulandı; ayrı kare kaydı yok |
+| Parametre durumu | Varsayılan yeşil aralığıyla çalıştırma yönlendirmesi verildi; kullanıcı ayrıca parametre değişikliği bildirmedi |
+| Doğrulanan kapsam | Bu ortamda renkli bölge tespiti ve uygun durum; kullanıcı beyanıyla kayıp/yeniden başlama |
+| Açık kontroller | Tespit sürerken alan dışına çıkma; küçük nesne koşulu; ikinci ışık koşulu |
+| Kanıtın saklanması | Kişisel kamera görüntüsü repoya yüklenmedi; bu kayıt paylaşılan görüntü ve kullanıcı beyanını özetler |
+
 ## Oturum şablonu
 
 | Alan | Kayıt |

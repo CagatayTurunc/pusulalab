@@ -2,6 +2,8 @@
 
 Bu aşamada amaç tek renkli bir nesneyi bulmak ve konum/boyut koşuluna göre arayüz durumunu gözlemlemek. Hazır prototipi çalıştırmak ile gerçek nesneyle kalibrasyon yapmak ayrı adımlardır.
 
+**Son durum:** Kullanıcı kamerada telefondaki yeşil bölgeyi tespit ettirdi; ekran görüntüsünde KİLİT VAR ve 8,188 s görüldü. Nesne kaldırıldığında ve yeniden gösterildiğinde sayacın sıfırlandığı kullanıcı tarafından doğrulandı. Alan dışı, küçük nesne ve ikinci ışık deneyi henüz doğrulanmadı.
+
 ## 1. Ön kontrol
 
 28 Kasım 2026 tarihinde Codex tarafından, kullanıcının kurduğu `.venv` ortamında sentetik video yeniden üretildi ve işlendi. Kamera açılmadı. Koşum kayıtları `results/experiments/2026-11-28-gorev2/` klasöründe.

@@ -2,7 +2,7 @@
 
 KTÜ Uzay Kulübü takım seçimi için **Görev 1: GNSS veri temizleme** ve **Görev 2: HSV ile renkli nesne tespiti** çalışma deposu. Amaç, problemden gereksinime, tasarımdan deney kanıtına izlenebilir bir süreç kurmaktır.
 
-**Durum:** Analiz ve ilk tasarım hazır. Yapay zekâ desteğiyle hazırlanan referans prototip 7 yerel testten geçti; kişisel deney ve anlatım aşaması açık. **Son teslim:** 30 Kasım 2026; saat duyuruda belirtilmedi.
+**Durum:** Analiz ve ilk tasarım hazır; referans prototip 7 yerel testten geçti. Kullanıcı GNSS eşiklerini çalıştırdı; gerçek kamerada yeşil tespiti ve sayaç sıfırlamayı doğruladı. Alan/boyut/ışık kontrolleri ve kişisel anlatım açık. **Son teslim:** 30 Kasım 2026; saat duyuruda belirtilmedi.
 
 ## Başlangıç sırası
 
