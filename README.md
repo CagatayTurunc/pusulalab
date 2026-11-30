@@ -29,7 +29,7 @@ Kamera için `python gorev2/color_demo.py --source 0`; çıkış `q`. Windows et
 
 - Görev 1: varsayılan ayarda 8 eksik satır ve 5 sıçrama işlendi; aynı 73 satırda hata **6,5455 m → 1,1653 m**. [İlk sonuçlar](docs/06-deney-sonuclari.md).
 - Görev 2: alan dışı, alan içi, kayıp ve küçük nesne için [sentetik video kabul kaydı](results/gorev2/acceptance.json). Gerçek kamerada yeşil tespit ve sayaç sıfırlama ayrıca doğrulandı; alan/boyut kamera kontrolleri henüz kaydedilmedi.
-- **Kendi sesimle 3-5 dakikalık video:** çekimden sonra bağlantı eklenecek.
+- **Anlatım videosu:** [Videonun bulunduğu Google Drive klasörü](https://drive.google.com/drive/folders/1c7qtcAL0MwXC5zkdZo_pZUjFzx77u0d7).
 - Repo şu anda özel; teslimde değerlendirici erişimi ve bağlantı paylaşımı tamamlanacak.
 
 [Yol haritası](ROADMAP.md) · [Gereksinimler](docs/02-gereksinim-analizi.md) · [Sistem tasarımı](docs/03-sistem-tasarimi.md) · [Mimari](docs/04-mimari.md) · [Deney günlüğü](docs/08-deney-gunlugu.md) · [Sunum rehberi](docs/Sunum.md)
